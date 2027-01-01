@@ -2,7 +2,7 @@
 
 A music player for YouTube Music, SoundCloud and your own files, on Windows, Android and iPhone.
 
-**Version 0.10.1:** [Windows](https://github.com/grejlovescode/vyne-releases/raw/main/VYNE-Setup.exe), [Android](https://github.com/grejlovescode/vyne-releases/raw/main/VYNE.apk), [iPhone](https://github.com/grejlovescode/vyne-releases/raw/main/VYNE.ipa), or see [grej.lol/vyne](https://grej.lol/vyne).
+**Version 0.10.2:** [Windows](https://github.com/grejlovescode/vyne-releases/raw/main/VYNE-Setup.exe), [Android](https://github.com/grejlovescode/vyne-releases/raw/main/VYNE.apk), [iPhone](https://github.com/grejlovescode/vyne-releases/raw/main/VYNE.ipa), or see [grej.lol/vyne](https://grej.lol/vyne).
 
 - **Windows:** run `VYNE-Setup`. If Windows shows a blue warning, click "More info", then "Run anyway".
 - **Android:** open the `.apk`. Android asks once whether your browser may install apps.
